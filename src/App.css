@@ -1,0 +1,190 @@
+/* App container styling */
+.App {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  padding: 20px;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* Dark theme specific styles */
+.dark-theme {
+  background: linear-gradient(135deg, #1e3a5f 0%, #2d1b4e 100%);
+  color: #f0f0f0;
+}
+
+.dark-theme h1, .dark-theme h2 {
+  color: #a78bfa; /* Purple for headings */
+}
+
+.dark-theme .form-group label {
+  color: #333;
+}
+
+.dark-theme .form-group input {
+  background-color: #2d3748;
+  color: #f0f0f0;
+  border: 1px solid #4a5568;
+}
+
+.dark-theme .form-group input::placeholder {
+  color: #a0aec0;
+}
+
+.dark-theme .form-group input:focus {
+  border-color: #a78bfa;
+  box-shadow: 0 0 8px rgba(167, 139, 250, 0.4);
+}
+
+.dark-theme button {
+  background-color: #a78bfa;
+  color: #1a202c;
+  border: none;
+}
+
+.dark-theme button:hover {
+  background-color: #8b5cf6;
+}
+
+.dark-theme button[type="button"] {
+  background-color: #4a5568;
+  color: #fff;
+}
+
+.dark-theme button[type="button"]:hover {
+  background-color: #2d3748;
+}
+
+.dark-theme .error {
+  color: #fc8181; /* Light red for errors */
+}
+
+.dark-theme .live-preview {
+  background-color: #2d3748;
+  border-color: #4a5568;
+}
+
+.dark-theme .live-preview p {
+  color: #e2e8f0;
+}
+
+/* Form styling */
+h1 {
+  color: #333;
+  margin-bottom: 30px;
+}
+
+form {
+  background-color: #fff;
+  padding: 30px;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  width: 100%;
+  max-width: 400px;
+}
+
+.dark-theme form {
+  background-color: #f5f5f5;
+}
+
+.form-group {
+  margin-bottom: 20px;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: bold;
+  color: #555;
+}
+
+.dark-theme .form-group label {
+  color: #333;
+}
+
+.form-group input[type="text"],
+.form-group input[type="email"] {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  font-size: 16px;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+  box-sizing: border-box;
+}
+
+.form-group input[type="text"]:focus,
+.form-group input[type="email"]:focus {
+  border-color: #007bff;
+  box-shadow: 0 0 5px rgba(0, 123, 255, 0.25);
+  outline: none;
+}
+
+button {
+  background-color: #007bff;
+  color: white;
+  padding: 10px 15px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 16px;
+  margin-right: 10px;
+  transition: background-color 0.3s ease;
+}
+
+button:hover {
+  background-color: #0056b3;
+}
+
+button[type="button"] {
+  background-color: #6c757d;
+}
+
+button[type="button"]:hover {
+  background-color: #5a6268;
+}
+
+.error {
+  color: #dc3545;
+  font-size: 14px;
+  margin-top: 5px;
+}
+
+.live-preview {
+  background-color: #e9ecef;
+  padding: 20px;
+  border-radius: 8px;
+  margin-top: 30px;
+  width: 100%;
+  max-width: 400px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+  border: 1px solid #ddd;
+}
+
+.live-preview h2 {
+  color: #333;
+  margin-top: 0;
+  margin-bottom: 15px;
+}
+
+.live-preview p {
+  margin: 5px 0;
+  color: #555;
+}
+
+.dark-theme .live-preview {
+  background-color: #2d3748;
+  border: 2px solid #4a5568;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+}
+
+.dark-theme .live-preview h2 {
+  color: #a78bfa;
+}
+
+.dark-theme .live-preview p {
+  color: #e2e8f0;
+  font-size: 16px;
+}
